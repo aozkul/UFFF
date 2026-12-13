@@ -17,6 +17,17 @@ for(const page of pages){
   assert.match(html,/<main id="main">/);
   assert(!/<script\b|<iframe\b|<form\b/.test(html),`${page}: unexpected active content`);
   assert(!/OWNER_INPUT_REQUIRED|TODO|lorem ipsum|localhost|127\.0\.0\.1|\/Users\//i.test(html),`${page}: internal or placeholder text`);
+  assert(!/1\.1\.1|1\.2\.1|release-note|releaseLabel|releaseNote/.test(html), `${page}: stale release notice`);
+  assert(html.includes('assets/1-2-1/icon.png'), `${page}: missing app icon`);
+  assert(html.includes('https://aozkul.github.io/UFFF/assets/1-2-1/roles.webp'), `${page}: missing social image`);
+  if(!page.includes('support/')&&!page.includes('privacy/')){
+    assert(!/önizleme|preview|vorschau|yakında|coming soon|demnächst/i.test(html), `${page}: unexpected teaser`);
+    const screens=[...html.matchAll(/<img [^>]*src="[^"]*assets\/1-2-1\/(\d\d-[a-z]+)-([a-z]+)\.webp"[^>]+alt="([^"]+)"/g)];
+    assert.equal(screens.length,8,`${page}: eight localized screens`);
+    assert.deepEqual(screens.map(m=>m[1]).sort(),['01-gifs','02-standard','03-motion','04-story','05-comedy','06-fantasy','07-spooky','08-ideas']);
+    assert(screens.every(m=>m[2]===lang && m[3].trim().length>8),`${page}: check language and alt text`);
+    assert(html.includes('https://apps.apple.com/app/id6810970852'));
+  }
   const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
   assert.equal(new Set(ids).size,ids.length,`${page}: duplicate IDs`);
   for(const m of html.matchAll(/\b(?:href|src)="([^"]+)"/g)){

@@ -12,11 +12,11 @@
     "description": "Fotoğrafından karikatür avatar oluştur. Mini filmler, sesli videolar, tepki GIF’leri ve yerel duo: UFFF’nin yeni iPhone deneyimini keşfet.",
     "eyebrow": "Kendi küçük çizgi film dünyan",
     "heading": "Fotoğrafın.<br>Karakterin.<br><em>Başrol sensin.</em>",
-    "lead": "Bir fotoğrafla kendine yeni bir rol ver. Şef ol, sihir yap, bir öpücük gönder. Kendi karakterinle küçük hikâyeler ve kocaman tepkiler yarat.",
-    "cta": "Yenilikleri keşfet",
+    "lead": "Avatarın senin sesinle doğum günü kutlasın, ormanda küçük bir tohumdan dev bir mantar büyütsün ya da bir GIF’le öpücük göndersin.",
+    "cta": "Neler yapabilirsin?",
     "download": "App Store’da görüntüle",
     "meta": "iPhone · iOS 18+ · TR / EN / DE",
-    "free": "İlk 3 oluşturma ücretsiz",
+    "free": "Ücretsiz başla · Abonelik yok",
     "occasions": [
       "Kutlamak için bir sebep?",
       "Aşk",
@@ -28,14 +28,12 @@
     "share": [
       "Bir tepkiyle çok şey söyle.",
       "MP4 video, GIF ya da PNG kart. Uygulamadan paylaş veya orijinal dosyanı sakla. İstersen GIF’lerini UFFF klavyesine ekleyip uyumlu mesajlaşma uygulamalarına kopyalayıp yapıştır.",
-      "Klavye isteğe bağlıdır. Gönderimi sen onaylarsın; alıcı uygulama GIF davranışını ve sıkıştırmayı belirler.",
-      "06-share",
-      "Video, GIF ve görsel kart için dışa aktarma seçenekleri."
+      "Klavye isteğe bağlıdır. Gönderimi sen onaylarsın; alıcı uygulama GIF davranışını ve sıkıştırmayı belirler."
     ],
     "price": [
-      "Önce tanışın.",
-      "İlk üç<br><em>bizden.</em>",
-      "Tüm oluşturma formatlarında toplam üç başarılı oluşturma ücretsiz. Sonrasında UFFF Forever ile tek seferlik satın alma: sınırsız yeni içerik.",
+      "UFFF Forever",
+      "Sınırsız<br><em>yarat.</em>",
+      "Tek seferlik satın almayla tüm Forever kostümlerini, özel sahneleri ve hareketleri aç. İstediğin kadar avatar, video ve GIF oluştur.",
       "Abonelik yok. Eski içeriklerin hep sende.",
       "İptal edilen veya başarısız işlemler hak tüketmez. Güncel fiyat, Apple satın alma ekranında mağaza bölgenin para birimiyle gösterilir.",
       "Satın alma ve haklar"
@@ -48,7 +46,7 @@
     "supportTitle": "Bir yerde<br><em>takıldın mı?</em>",
     "supportDescription": "UFFF avatar, mini film, sesli video, GIF klavyesi, satın alma ve paylaşım desteği.",
     "supportEyebrow": "UFFF destek",
-    "supportLead": "Avatar, mini film, sesli video, GIF, klavye ve satın alma için kısa yanıtlar. Yeni özellikler 1.1.1 ile geliyor.",
+    "supportLead": "Avatar, mini film, sesli video, GIF, klavye ve satın alma için kısa yanıtlar.",
     "contact": [
       "Birlikte bakalım.",
       "Sorunu anlat, kaldığın yerden devam etmene yardımcı olalım.",
@@ -64,7 +62,7 @@
       ],
       [
         "Avatarımı nasıl oluştururum veya değiştiririm?",
-        "Ana ekrandaki avatarın kamera düğmesine dokun. Düzenleyicide “Başka bir fotoğraf kullan” bölümünden fotoğraf çek veya seç. Beden ve karşılama hareketini önizleyip kaydet. Ana ekran avatarını kişiselleştirmek oluşturma hakkı tüketmez. Yeni içerik oluştururken kayıtlı avatarını yeniden seçebilirsin."
+        "Ana ekrandaki avatarın kamera düğmesine dokun. Düzenleyicide “Başka bir fotoğraf kullan” bölümünden fotoğraf çek veya seç. Beden ve karşılama hareketini önizleyip kaydet. Standart kıyafet değişiklikleri ücretsiz. Yeni bir fotoğrafı avatara dönüştürürken yalnızca portreyi onayladığında bir avatar hakkı kullanırsın."
       ],
       [
         "Fotoğraf işleme uzun sürüyor veya benzerlik zayıf.",
@@ -95,8 +93,8 @@
         "Önizlemede doğal ses seçeneğini dene; ince ve kalın seçenekler sesi bilerek değiştirir. Mikrofonu kapatmadan, telefona normal konuşma mesafesinde, müzik ve arka plan konuşması olmadan kayıt yap. Ağız hareketi kayıttan üretilir ve her hece için kusursuz eşleşme garanti edilmez. Belirgin bir hata varsa saniyesini ve seçtiğin karakter/animasyonu yazman yeterli."
       ],
       [
-        "Üç ücretsiz hak tam olarak nasıl çalışıyor?",
-        "Toplam üç başarılı oluşturma ücretsizdir. İptal edilen veya başarısız işlemler hak tüketmez. Üçüncü başarılı oluşturmandan sonra yeni bir yaratık için UFFF Forever satın alman gerekir. Oluşturulmuş yaratıkların kullanılabilir kalır. Bir yaratığı silmek veya yerel içeriği sıfırlamak ücretsiz hakları yenilemez."
+        "Ücretsiz haklarımı nerede görebilirim?",
+        "Ana ekranda karakterinin altındaki hak bilgisine dokun. Kalan fotoğraf, video ve GIF hakların ayrı ayrı görünür. Sesli videolar ve mini filmler aynı hakkı paylaşır. Kullanım sınırları yüklü sürümüne göre değişebilir. Kaydettiğin içerikleri tekrar paylaşmak ücretsiz. İptal edilen veya başarısız işlemler hak tüketmez."
       ],
       [
         "UFFF Forever abonelik mi?",
@@ -118,7 +116,7 @@
     "privacyTitle": "Fotoğrafın sende.<br><em>Sesin de.</em>",
     "privacyDescription": "UFFF gizlilik politikası: cihazda fotoğraf ve ses işleme, avatarlar, yerel saklama, GIF klavyesi ve isteğe bağlı paylaşım.",
     "privacyEyebrow": "Gizlilik politikası",
-    "privacyLead": "Fotoğrafın ve sesin cihazında bir karaktere dönüşür. Bu sayfa uygulamanın, isteğe bağlı klavyenin ve web sitesinin veri akışını açıklar. Yeni avatar/GIF özellikleri 1.1.1 kapsamındadır.",
+    "privacyLead": "Fotoğrafın ve sesin cihazında bir karaktere dönüşür. Bu sayfa uygulamanın, isteğe bağlı klavyenin ve web sitesinin veri akışını açıklar.",
     "updated": "Son güncelleme: 17 Ekim 2026",
     "toc": "Bu sayfada",
     "summary": [
@@ -165,7 +163,7 @@
       [
         "purchases",
         "Satın alma ve ücretsiz haklar",
-        "<p>Apple, App Store üzerinden ödemeyi ve satın alma geçmişini yönetir. UFFF ödeme kartı bilgilerini almaz. Uygulama, sınırsız oluşturma hakkını açmak veya geri yüklemek için Apple’ın doğrulanmış satın alma durumunu kullanır. Apple’ın veri işleme koşulları için <a href=\"https://www.apple.com/legal/privacy/\">Apple Gizlilik Politikası</a> geçerlidir.</p><p>Üç ücretsiz başarılı oluşturma sayısı ve yerel satın alma durumu cihaz üzerinde tutulur. İçerikleri silmek kullanılmış ücretsiz hakları yenilemez veya Apple satın almasını iptal etmez.</p>"
+        "<p>Apple, App Store üzerinden ödemeyi ve satın alma geçmişini yönetir. UFFF ödeme kartı bilgilerini almaz. Uygulama, sınırsız oluşturma hakkını açmak veya geri yüklemek için Apple’ın doğrulanmış satın alma durumunu kullanır. Apple’ın veri işleme koşulları için <a href=\"https://www.apple.com/legal/privacy/\">Apple Gizlilik Politikası</a> geçerlidir.</p><p>Ücretsiz kullanım sayaçları ve yerel satın alma durumu cihaz üzerinde tutulur. İçerikleri silmek kullanılmış ücretsiz hakları yenilemez veya Apple satın almasını iptal etmez.</p>"
       ],
       [
         "support",
@@ -193,10 +191,7 @@
     "privacyLink": "Gizlilik politikası",
     "supportLink": "Destek",
     "rights": "Tüm hakları saklıdır.",
-    "releaseLabel": "1.1.1’e ilk bakış",
-    "releaseNote": "Bu sayfa yaklaşan 1.1.1 sürümünün yeniliklerini gösterir. App Store’da şu anda 1.0 sunuluyor.",
-    "heroAlt": "UFFF uygulamasında fotoğraftan oluşturulmuş kişisel avatar ve beden seçimi.",
-    "art": "Bu defa başrol sensin.",
+    "heroAlt": "Beyaz kıyafetli avatar el sallarken tepki GIF’i oluşturma ekranı.",
     "chips": [
       "Fotoğraftan avatar",
       "Cihazında işlenir",
@@ -205,53 +200,59 @@
     "sections": [
       "Avatarın",
       "Üç farklı yol",
+      "Kostümler",
       "Birlikte oyna",
       "UFFF Forever"
     ],
     "avatar": [
       "Bir fotoğraf. Bir sürü ihtimal.",
       "Sana ait bir karakter.<br>Her role hazır.",
-      "Fotoğraf çek veya arşivinden seç. Avatarının bedenini, rengini ve karşılama hareketini canlı önizlemede ayarla. Ana ekranına kaydet; bir sonraki hikâyende yeniden seç.",
+      "Fotoğrafını seç, sonra kıyafetini ve karşılama hareketini dene. Kaydettiğin karakter ana ekranda seni bekler.",
       [
-        "32 beden: şef, pilot, sihirbaz ve daha fazlası",
-        "66 performans, içinde 32 mini film",
-        "Fotoğraf kullanmadan 18 hazır karakter"
+        "32 standart kıyafet",
+        "93 animasyon ve 41 sahne",
+        "Fotoğrafsız başlamak için 18 hazır karakter"
       ]
     ],
     "avatarNote": "Gerçek uygulama ekranları. Sonuç, seçtiğin fotoğrafa göre değişir.",
-    "bodyAlt": "Kişisel avatar için farklı bedenler ve kostümlerin canlı önizlemesi.",
+    "bodyAlt": "Kişisel avatarın standart gardırobu ve kıyafet seçenekleri.",
     "formatsTitle": "Ne yapmak istersin?",
     "formatsLead": "En başta formatını seç. Her yol, ihtiyacın olan adımlarla ilerler.",
     "formats": [
       [
         "Sesli video",
-        "Bir cümlene karakter kat. 8 saniyeye kadar kaydet; doğal sesini koru veya hafif ince/kalın efekti dene.",
+        "En fazla 8 saniye kaydet. Kendi sesini kullan veya karakterinin sesini biraz inceltip kalınlaştır.",
         "Karakter → Sahne → Hareket → Ses",
-        "05-voice",
-        "Avatarla sesli video önizlemesi."
+        "03-motion",
+        "Kristal sarayda kendi sesinle konuşan avatar."
       ],
       [
         "Mini film",
-        "Şefin mutfağa girsin, sihirbazın numarasını yapsın. Sahneni ve hikâyeni seç; istersen sesini ekle.",
-        "Karakter → Sahne → Hikâye → Önizleme",
-        "03-movies",
-        "Şef bedenindeki avatar ve mini film seçimi."
+        "Ormanda bir tohumdan dev bir mantar büyüt. Sahneni ve hikâyeni seç, istersen sesini ekle.",
+        "Karakter → Sahne → Hikâye → Paylaş",
+        "04-story",
+        "Peri kostümündeki avatarın ormanda geçen mini filmi."
       ],
       [
         "Tepki GIF’leri",
         "Bir selam, bir kutlama, dramatik bir tepki. Tüm animasyon koleksiyonundan kendi sessiz GIF paketini seç.",
         "Karakter → Hareketler → GIF paketi",
-        "04-gifs",
-        "Kişisel avatar için tepki GIF animasyonları."
+        "08-ideas",
+        "Doğum günü pastasıyla kutlama GIF’i."
       ]
     ],
     "duo": [
       "İki başrol. Tek sahne.",
-      "Kayıtlı iki karakterini aynı iPhone’da buluştur. Sahneyi seç, birlikte önizle ve hangi seslerin duyulacağını belirle. Tekli içeriklerin ve duoların kütüphanede ayrı sekmelerde yerini bulsun.",
-      "07-duo",
-      "UFFF’de iki karakterli yerel duo sahnesi."
+      "Kayıtlı iki karakterini aynı iPhone’da buluştur. Sahneye ve duyulacak seslere sen karar ver. İkililerini kütüphanedeki Duo sekmesinde bulabilirsin."
     ],
-    "purchaseFAQIndex": 9
+    "purchaseFAQIndex": 9,
+    "wardrobe": [
+      "Bugün hangi roldesin?",
+      "Dokuz koleksiyondan 27 özel kostümü dene. Her kostümün kendine özgü bir sahnesi ve hareketi var.",
+      "Kayan Muz kostümlü avatar meyve tezgâhının önünde.",
+      "Köz Anka, alevli kanatlarıyla gün batımında.",
+      "Hayalet Dük, ay ışığında şatosunun önünde."
+    ]
   },
   "en": {
     "name": "English",
@@ -266,11 +267,11 @@
     "description": "Turn your photo into a cartoon avatar. Discover mini movies, voice videos, reaction GIFs and local duos in the new UFFF for iPhone.",
     "eyebrow": "Your little cartoon world",
     "heading": "Your photo.<br>Your character.<br><em>Your moment.</em>",
-    "lead": "Give yourself a new role. Become a chef, do a magic trick, send a kiss. Make little stories and big reactions with a character of your own.",
-    "cta": "Explore what’s new",
+    "lead": "Let your avatar wish someone a happy birthday in your voice, grow a giant mushroom from a tiny seed or send a kiss as a GIF.",
+    "cta": "Explore the formats",
     "download": "View on the App Store",
     "meta": "iPhone · iOS 18+ · EN / TR / DE",
-    "free": "Your first 3 creations are free",
+    "free": "Start for free · No subscription",
     "occasions": [
       "Something to celebrate?",
       "Love",
@@ -282,14 +283,12 @@
     "share": [
       "A little reaction goes a long way.",
       "Share an MP4 video, a GIF or a PNG card. Send from the app or save your original file. Add GIFs to the optional UFFF keyboard to copy and paste into compatible messaging apps.",
-      "The keyboard is optional. You choose when to send; the receiving app controls GIF handling and compression.",
-      "06-share",
-      "UFFF export options for video, GIF and image cards."
+      "The keyboard is optional. You choose when to send; the receiving app controls GIF handling and compression."
     ],
     "price": [
-      "Get to know each other.",
-      "The first three<br><em>are on us.</em>",
-      "Three successful creations are free in total across all formats. Then UFFF Forever unlocks unlimited new creations with one purchase.",
+      "UFFF Forever",
+      "Create<br><em>without limits.</em>",
+      "One purchase unlocks every Forever costume, scene and matching move. Make as many avatars, videos and GIFs as you like.",
       "No subscription. Your old creations stay yours.",
       "Failed or cancelled creations don’t use a credit. Apple’s purchase screen shows the current price in your storefront’s currency.",
       "Purchases and free creations"
@@ -302,7 +301,7 @@
     "supportTitle": "A little<br><em>stuck?</em>",
     "supportDescription": "Help with UFFF photo avatars, mini movies, voice videos, GIF keyboard, sharing and one-time purchases.",
     "supportEyebrow": "UFFF support",
-    "supportLead": "Short answers about avatars, mini movies, voice videos, GIFs, the keyboard and purchases. New features arrive with 1.1.1.",
+    "supportLead": "Short answers about avatars, mini movies, voice videos, GIFs, the keyboard and purchases.",
     "contact": [
       "Let’s figure it out.",
       "Tell us what happened so we can help you get back to creating.",
@@ -318,7 +317,7 @@
       ],
       [
         "How do I create or change my avatar?",
-        "Tap the camera badge on your home avatar. In the editor, open “Use another photo” to take or choose a photo. Preview a body and greeting, then save. Personalizing the home avatar does not use a creation credit. You can select the saved avatar again when making new content."
+        "Tap the camera badge on your home avatar. In the editor, open “Use another photo” to take or choose a photo. Preview a body and greeting, then save. Standard outfit changes are free. When you create a new avatar from a photo, only confirming the portrait uses an avatar credit."
       ],
       [
         "Photo processing takes a long time, or the likeness is weak.",
@@ -349,8 +348,8 @@
         "Try the natural voice in the preview; the high and low options intentionally change your voice. Keep the microphone uncovered and speak at a normal distance from your phone without music or background conversation. Mouth movement is generated from your recording; a perfect match for every syllable is not guaranteed. For a noticeable issue, tell us the approximate second and your chosen character and animation."
       ],
       [
-        "How do the three free creations work?",
-        "You get three successful creations in total. Cancelled or failed attempts do not use a credit. After your third successful creation, UFFF Forever is required to create a new creature. Existing creatures remain available. Deleting a creature or resetting local content does not renew free credits."
+        "Where can I see my free uses?",
+        "Tap the allowance below the character on your home screen to see your remaining photo avatars, videos and GIFs. Voice videos and mini movies share one allowance. Limits can vary by app version. Sharing saved creations again is free. Canceled or failed attempts don’t use credits."
       ],
       [
         "Is UFFF Forever a subscription?",
@@ -372,7 +371,7 @@
     "privacyTitle": "Your photo stays yours.<br><em>So does your voice.</em>",
     "privacyDescription": "UFFF privacy: on-device photo and voice processing, local avatars, storage, optional GIF keyboard and sharing.",
     "privacyEyebrow": "Privacy policy",
-    "privacyLead": "Your photo and voice become a character on your device. This page explains how the app, optional keyboard and website handle data. New avatar/GIF features are part of 1.1.1.",
+    "privacyLead": "Your photo and voice become a character on your device. This page explains how the app, optional keyboard and website handle data.",
     "updated": "Last updated: October 17, 2026",
     "toc": "On this page",
     "summary": [
@@ -419,7 +418,7 @@
       [
         "purchases",
         "Purchases and free credits",
-        "<p>Apple manages payment and purchase history through the App Store. UFFF does not receive your payment card details. The app uses verified purchase status from Apple to unlock or restore unlimited creation. See the <a href=\"https://www.apple.com/legal/privacy/\">Apple Privacy Policy</a> for Apple’s processing practices.</p><p>The count of three free successful creations and local purchase status are held on your device. Deleting content does not renew used free credits or cancel your Apple purchase.</p>"
+        "<p>Apple manages payment and purchase history through the App Store. UFFF does not receive your payment card details. The app uses verified purchase status from Apple to unlock or restore unlimited creation. See the <a href=\"https://www.apple.com/legal/privacy/\">Apple Privacy Policy</a> for Apple’s processing practices.</p><p>Free usage counts and local purchase status are held on your device. Deleting content does not renew used free credits or cancel your Apple purchase.</p>"
       ],
       [
         "support",
@@ -447,10 +446,7 @@
     "privacyLink": "Privacy policy",
     "supportLink": "Support",
     "rights": "All rights reserved.",
-    "releaseLabel": "A first look at 1.1.1",
-    "releaseNote": "This page previews the upcoming 1.1.1 update. Version 1.0 is currently available on the App Store.",
-    "heroAlt": "Real UFFF screen showing a personal photo avatar and body selection.",
-    "art": "You’re the main character.",
+    "heroAlt": "A white-suited avatar waving in the reaction GIF editor.",
     "chips": [
       "Photo to avatar",
       "Made on your iPhone",
@@ -459,53 +455,59 @@
     "sections": [
       "Your avatar",
       "Three ways to play",
+      "Costumes",
       "Better together",
       "UFFF Forever"
     ],
     "avatar": [
       "One face. So many roles.",
       "A character of your own.<br>A world to play in.",
-      "Take a photo or choose one. Pick a body, color and greeting while watching your avatar in a live preview. Save it to your home screen, then choose it again for your next story.",
+      "Choose a photo and try different outfits and greetings. Save your character to see it on your home screen.",
       [
-        "32 bodies: chefs, pilots, magicians and more",
-        "66 performances, including 32 mini movies",
+        "32 standard outfits",
+        "93 animations and 41 scenes",
         "18 ready-made characters if you skip the photo"
       ]
     ],
     "avatarNote": "Real app screens. Results vary with your photo.",
-    "bodyAlt": "Live preview of different bodies and outfits for a personal avatar.",
+    "bodyAlt": "The avatar editor with standard outfits and wardrobe controls.",
     "formatsTitle": "What will you make?",
     "formatsLead": "Choose your format first. Each path takes you through just the steps you need.",
     "formats": [
       [
         "Voice video",
-        "Give a little line a lot of character. Record up to 8 seconds; keep your voice natural or try a gentle higher or lower effect.",
+        "Record up to eight seconds. Keep your own voice or shift the pitch a little higher or lower.",
         "Character → Scene → Action → Voice",
-        "05-voice",
-        "Voice video preview with a personal cartoon avatar."
+        "03-motion",
+        "A talking avatar in a crystal palace."
       ],
       [
         "Mini movie",
-        "Send your chef into the kitchen or let your magician do a trick. Choose a scene and story. Add your voice if you like.",
-        "Character → Scene → Story → Preview",
-        "03-movies",
-        "Chef avatar and mini movie story selection."
+        "Grow a giant mushroom from a tiny seed. Choose your scene and story, then add your voice if you like.",
+        "Character → Scene → Story → Share",
+        "04-story",
+        "A forest mini movie with an avatar in a fairy costume."
       ],
       [
         "Reaction GIFs",
         "A hello, a celebration, a wonderfully dramatic reaction. Pick from the full animation collection to make your own silent GIF pack.",
         "Character → Actions → GIF pack",
-        "04-gifs",
-        "Reaction GIF animation selection for a personal avatar."
+        "08-ideas",
+        "A birthday GIF with a cake and candles."
       ]
     ],
     "duo": [
       "Two stars. One scene.",
-      "Bring two saved characters together on the same iPhone. Choose a scene, preview their performance and decide which voices to include. Separate library tabs keep singles and duos easy to find.",
-      "07-duo",
-      "Two saved characters performing together in a local UFFF duo."
+      "Bring two saved characters together on your iPhone. Choose their scene and whose voice to hear. Find them in the Duo tab in your library."
     ],
-    "purchaseFAQIndex": 9
+    "purchaseFAQIndex": 9,
+    "wardrobe": [
+      "Who are you today?",
+      "Try 27 costumes across nine collections. Each one comes with its own scene and animation.",
+      "An avatar in the Slippery Banana outfit at a fruit stand.",
+      "The Ember Phoenix spreads fiery wings at sunset.",
+      "The Phantom Duke in front of a moonlit castle."
+    ]
   },
   "de": {
     "name": "Deutsch",
@@ -520,11 +522,11 @@
     "description": "Dein Foto als Cartoon-Avatar. Entdecke Mini-Filme, Sprachvideos, Reaktions-GIFs und lokale Duos im neuen UFFF für iPhone.",
     "eyebrow": "Deine kleine Cartoon-Welt",
     "heading": "Dein Foto.<br>Deine Figur.<br><em>Dein Auftritt.</em>",
-    "lead": "Schlüpfe in eine neue Rolle. Koche, zaubere oder wirf einen Kuss zu. Erstelle kleine Geschichten und große Reaktionen mit deiner eigenen Figur.",
-    "cta": "Neuheiten entdecken",
+    "lead": "Lass deine Figur mit deiner Stimme zum Geburtstag gratulieren, einen riesigen Pilz wachsen lassen oder einen Kuss als GIF verschicken.",
+    "cta": "Formate entdecken",
     "download": "Im App Store ansehen",
     "meta": "iPhone · iOS 18+ · DE / EN / TR",
-    "free": "Die ersten 3 Kreationen gratis",
+    "free": "Kostenlos starten · Kein Abo",
     "occasions": [
       "Ein Grund zum Feiern?",
       "Liebe",
@@ -536,14 +538,12 @@
     "share": [
       "Eine kleine Reaktion sagt so viel.",
       "Teile ein MP4-Video, ein GIF oder eine PNG-Karte. Direkt aus der App, oder speichere die Originaldatei. Mit der optionalen UFFF-Tastatur kannst du GIFs in kompatible Nachrichten-Apps kopieren und einfügen.",
-      "Die Tastatur ist optional. Du entscheidest, wann du sendest. Die empfangende App bestimmt GIF-Wiedergabe und Komprimierung.",
-      "06-share",
-      "UFFF-Exportoptionen für Videos, GIFs und Bildkarten."
+      "Die Tastatur ist optional. Du entscheidest, wann du sendest. Die empfangende App bestimmt GIF-Wiedergabe und Komprimierung."
     ],
     "price": [
-      "Lernt euch kennen.",
-      "Die ersten drei<br><em>sind gratis.</em>",
-      "Insgesamt sind drei erfolgreiche Kreationen über alle Formate hinweg kostenlos. Danach schaltet UFFF Forever mit einem einmaligen Kauf unbegrenzt neue Kreationen frei.",
+      "UFFF Forever",
+      "Grenzenlos<br><em>kreativ.</em>",
+      "Mit einem einzigen Kauf erhältst du alle Forever-Kostüme mit den passenden Szenen und Bewegungen. Erstelle unbegrenzt Avatare, Videos und GIFs.",
       "Kein Abo. Deine bisherigen Kreationen bleiben.",
       "Fehlgeschlagene oder abgebrochene Vorgänge verbrauchen kein Guthaben. Apples Kaufdialog zeigt den aktuellen Preis in der Währung deiner App-Store-Region.",
       "Käufe und kostenlose Kreationen"
@@ -556,7 +556,7 @@
     "supportTitle": "Kommst du<br><em>nicht weiter?</em>",
     "supportDescription": "Hilfe zu UFFF-Foto-Avataren, Mini-Filmen, Sprachvideos, GIF-Tastatur, Teilen und einmaligen Käufen.",
     "supportEyebrow": "UFFF Support",
-    "supportLead": "Kurze Antworten zu Avataren, Mini-Filmen, Sprachvideos, GIFs, Tastatur und Käufen. Neue Funktionen kommen mit 1.1.1.",
+    "supportLead": "Kurze Antworten zu Avataren, Mini-Filmen, Sprachvideos, GIFs, Tastatur und Käufen.",
     "contact": [
       "Schauen wir gemeinsam.",
       "Erzähl uns, was passiert ist, damit du bald weitergestalten kannst.",
@@ -572,7 +572,7 @@
       ],
       [
         "Wie erstelle oder ändere ich meinen Avatar?",
-        "Tippe auf das Kamerasymbol am Startbildschirm-Avatar. Öffne im Editor „Anderes Foto verwenden“, um ein Foto aufzunehmen oder auszuwählen. Wähle Körper und Begrüßung mit Vorschau und speichere. Das Personalisieren des Startbildschirm-Avatars verbraucht kein Guthaben. Für neue Inhalte kannst du den gespeicherten Avatar erneut auswählen."
+        "Tippe auf das Kamerasymbol am Startbildschirm-Avatar. Öffne im Editor „Anderes Foto verwenden“, um ein Foto aufzunehmen oder auszuwählen. Wähle Körper und Begrüßung mit Vorschau und speichere. Standard-Outfits kannst du kostenlos wechseln. Bei einem neuen Foto-Avatar zählt erst die Bestätigung des Porträts."
       ],
       [
         "Die Fotoverarbeitung dauert lange oder die Ähnlichkeit ist schwach.",
@@ -603,8 +603,8 @@
         "Probiere die natürliche Stimme in der Vorschau. Die hohe und tiefe Variante verändern den Klang absichtlich. Lass das Mikrofon frei und sprich mit normalem Abstand zum Telefon, ohne Musik oder Gespräche im Hintergrund. Die Mundbewegung entsteht aus deiner Aufnahme; eine perfekte Übereinstimmung jeder Silbe wird nicht garantiert. Bei einem deutlichen Fehler reichen die ungefähre Sekunde sowie die gewählte Figur und Animation."
       ],
       [
-        "Wie funktionieren die drei kostenlosen Erstellungen?",
-        "Insgesamt sind drei erfolgreiche Erstellungen kostenlos. Abgebrochene oder fehlgeschlagene Versuche verbrauchen kein Guthaben. Nach der dritten erfolgreichen Erstellung brauchst du UFFF Forever für eine neue Figur. Bereits erstellte Figuren bleiben nutzbar. Das Löschen einer Figur oder Zurücksetzen lokaler Inhalte erneuert das kostenlose Guthaben nicht."
+        "Wo sehe ich meine kostenlosen Nutzungen?",
+        "Tippe auf die Anzeige unter deiner Figur auf dem Startbildschirm. Dort siehst du die verbleibenden Foto-Avatare, Videos und GIFs. Sprachvideos und Mini-Filme teilen sich ein Kontingent. Die Anzahl kann je nach App-Version variieren. Das erneute Teilen gespeicherter Inhalte ist kostenlos. Abbrüche und Fehler verbrauchen kein Guthaben."
       ],
       [
         "Ist UFFF Forever ein Abonnement?",
@@ -626,7 +626,7 @@
     "privacyTitle": "Dein Foto bleibt bei dir.<br><em>Deine Stimme auch.</em>",
     "privacyDescription": "UFFF-Datenschutz: lokale Foto- und Sprachverarbeitung, Avatare, Speicherung, optionale GIF-Tastatur und Teilen.",
     "privacyEyebrow": "Datenschutzerklärung",
-    "privacyLead": "Dein Foto und deine Stimme werden auf deinem Gerät zu einer Figur. Hier erklären wir den Umgang mit Daten in App, optionaler Tastatur und Website. Neue Avatar/GIF-Funktionen gehören zu 1.1.1.",
+    "privacyLead": "Dein Foto und deine Stimme werden auf deinem Gerät zu einer Figur. Hier erklären wir den Umgang mit Daten in App, optionaler Tastatur und Website.",
     "updated": "Zuletzt aktualisiert: 17. Oktober 2026",
     "toc": "Auf dieser Seite",
     "summary": [
@@ -673,7 +673,7 @@
       [
         "purchases",
         "Käufe und kostenloses Guthaben",
-        "<p>Apple verwaltet Zahlung und Kaufverlauf über den App Store. UFFF erhält keine Zahlungskartendaten. Die App verwendet den von Apple bestätigten Kaufstatus, um unbegrenzte Erstellungen freizuschalten oder wiederherzustellen. Für Apples Datenverarbeitung gilt die <a href=\"https://www.apple.com/legal/privacy/\">Apple-Datenschutzrichtlinie</a>.</p><p>Die Anzahl der drei kostenlosen erfolgreichen Erstellungen und der lokale Kaufstatus werden auf deinem Gerät gespeichert. Das Löschen von Inhalten erneuert kein verbrauchtes Guthaben und storniert keinen Apple-Kauf.</p>"
+        "<p>Apple verwaltet Zahlung und Kaufverlauf über den App Store. UFFF erhält keine Zahlungskartendaten. Die App verwendet den von Apple bestätigten Kaufstatus, um unbegrenzte Erstellungen freizuschalten oder wiederherzustellen. Für Apples Datenverarbeitung gilt die <a href=\"https://www.apple.com/legal/privacy/\">Apple-Datenschutzrichtlinie</a>.</p><p>Die Zähler für kostenlose Nutzungen und der lokale Kaufstatus werden auf deinem Gerät gespeichert. Das Löschen von Inhalten erneuert kein verbrauchtes Guthaben und storniert keinen Apple-Kauf.</p>"
       ],
       [
         "support",
@@ -701,10 +701,7 @@
     "privacyLink": "Datenschutzerklärung",
     "supportLink": "Support",
     "rights": "Alle Rechte vorbehalten.",
-    "releaseLabel": "Ein erster Blick auf 1.1.1",
-    "releaseNote": "Diese Seite zeigt das kommende Update 1.1.1. Im App Store ist derzeit Version 1.0 verfügbar.",
-    "heroAlt": "Echter UFFF-Bildschirm mit persönlichem Foto-Avatar und Körperauswahl.",
-    "art": "Du spielst die Hauptrolle.",
+    "heroAlt": "Ein Avatar im weißen Anzug winkt im GIF-Editor.",
     "chips": [
       "Vom Foto zum Avatar",
       "Auf deinem iPhone",
@@ -713,52 +710,58 @@
     "sections": [
       "Dein Avatar",
       "Drei Möglichkeiten",
+      "Kostüme",
       "Zusammen spielen",
       "UFFF Forever"
     ],
     "avatar": [
       "Ein Gesicht. So viele Rollen.",
       "Deine eigene Figur.<br>Deine kleine Welt.",
-      "Nimm ein Foto auf oder wähle eines aus. Probiere Körper, Farbe und Begrüßung mit einer Live-Vorschau aus. Speichere den Avatar für deinen Startbildschirm und wähle ihn für die nächste Geschichte wieder aus.",
+      "Wähle ein Foto und probiere verschiedene Outfits und Begrüßungen aus. Nach dem Speichern wartet deine Figur auf dem Startbildschirm.",
       [
-        "32 Körper: Köche, Piloten, Zauberer und mehr",
-        "66 Auftritte, darunter 32 Mini-Filme",
+        "32 Standard-Outfits",
+        "93 Animationen und 41 Szenen",
         "18 fertige Figuren, auch ohne eigenes Foto"
       ]
     ],
     "avatarNote": "Echte App-Bildschirme. Das Ergebnis hängt vom Foto ab.",
-    "bodyAlt": "Live-Vorschau verschiedener Körper und Outfits für einen persönlichen Avatar.",
+    "bodyAlt": "Die Garderobe mit Standard-Outfits im Avatar-Editor.",
     "formatsTitle": "Was möchtest du machen?",
     "formatsLead": "Wähle zuerst dein Format. Jeder Weg führt dich durch die Schritte, die du dafür brauchst.",
     "formats": [
       [
         "Sprachvideo",
-        "Ein kleiner Satz, viel Charakter. Nimm bis zu 8 Sekunden auf. Behalte deine Stimme oder probiere einen sanften höheren oder tieferen Effekt.",
+        "Nimm bis zu acht Sekunden auf. Behalte deine eigene Stimme oder lass sie etwas höher oder tiefer klingen.",
         "Figur → Szene → Bewegung → Stimme",
-        "05-voice",
-        "Sprachvideo-Vorschau mit einem persönlichen Cartoon-Avatar."
+        "03-motion",
+        "Eine sprechende Figur im Kristallpalast."
       ],
       [
         "Mini-Film",
-        "Dein Koch geht in die Küche, dein Zauberer zeigt einen Trick. Wähle Szene und Geschichte. Deine Stimme kommt auf Wunsch dazu.",
-        "Figur → Szene → Geschichte → Vorschau",
-        "03-movies",
-        "Koch-Avatar und Auswahl einer Mini-Film-Geschichte."
+        "Lass im Wald einen riesigen Pilz wachsen. Wähle eine Szene und eine Geschichte. Wenn du magst, füge deine Stimme hinzu.",
+        "Figur → Szene → Geschichte → Teilen",
+        "04-story",
+        "Eine Figur im Feenkostüm in einem Mini-Film im Wald."
       ],
       [
         "Reaktions-GIFs",
         "Ein Hallo, ein Jubel, eine herrlich dramatische Reaktion. Wähle aus allen Animationen dein eigenes stummes GIF-Paket.",
         "Figur → Bewegungen → GIF-Paket",
-        "04-gifs",
-        "Auswahl von Reaktions-GIFs für einen persönlichen Avatar."
+        "08-ideas",
+        "Ein Geburtstags-GIF mit Torte und Kerzen."
       ]
     ],
     "duo": [
       "Zwei Stars. Eine Szene.",
-      "Bringe zwei gespeicherte Figuren auf demselben iPhone zusammen. Wähle die Szene, sieh dir die Vorschau an und entscheide, welche Stimmen zu hören sind. Eigene Bereiche in der Sammlung halten Einzelkreationen und Duos übersichtlich.",
-      "07-duo",
-      "Zwei gespeicherte Figuren gemeinsam in einer lokalen UFFF-Duoszene."
+      "Bring zwei gespeicherte Figuren auf deinem iPhone zusammen. Wähle die Szene und entscheide, welche Stimmen zu hören sind. Deine Duos findest du in der Mediathek unter „Duo“."
     ],
-    "purchaseFAQIndex": 9
+    "purchaseFAQIndex": 9,
+    "wardrobe": [
+      "Wer bist du heute?",
+      "Wähle aus 27 Kostümen in neun Kollektionen. Jedes Kostüm hat seine eigene Szene und Animation.",
+      "Eine Figur im Bananenkostüm vor einem Obststand.",
+      "Ein Phönix breitet im Abendlicht seine feurigen Flügel aus.",
+      "Ein Geisterherzog vor einem Schloss im Mondlicht."
+    ]
   }
 }
